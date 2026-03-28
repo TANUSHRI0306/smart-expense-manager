@@ -1,0 +1,27 @@
+{
+    "budget": 5000.0,
+    "goal": 1000.0,
+    "expenses": [
+        {
+            "id": "d5d5a1d7-b0e1-4f38-87cd-12a95ddf9493",
+            "amount": 200.0,
+            "category": "Shopping",
+            "date": "2026-03-28",
+            "time": "12:17:49"
+        },
+        {
+            "id": "c07f1289-956f-4a0c-8626-c358bfe8eabc",
+            "amount": 350.0,
+            "category": "Rent",
+            "date": "2026-03-27",
+            "time": "14:26:18"
+        },
+        {
+            "id": "3b5ea454-afb5-42f0-9691-34f48793633e",
+            "amount": 350.0,
+            "category": "Shopping",
+            "date": "2026-03-27",
+            "time": "14:27:24"
+        }
+    ]
+}
